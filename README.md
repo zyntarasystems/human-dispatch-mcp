@@ -1,6 +1,7 @@
 # human-dispatch-mcp
 
-🌐 **[humandispatch.ai](https://humandispatch.ai)** — Homepage & provider docs
+> [!WARNING]
+> **This project was sunset in December 2026.** `human-dispatch-mcp` is deprecated and no longer maintained: there will be no further releases, bug fixes or security updates. The npm package is marked deprecated and this repository is archived and read-only. See [humandispatch.ai](https://humandispatch.ai).
 
 **A universal dispatch layer for AI-agent-to-human task routing** — Any business (law firms, VA services, freelancers, agencies) can plug in via webhooks and start receiving AI-dispatched tasks in minutes.
 
